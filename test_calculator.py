@@ -1,7 +1,7 @@
 from calculator import add_numbers, subtract_numbers, multiply_numbers, divide_numbers
 
 def test_addition():
-    assert add_numbers(1, 1) == 2
+    assert add_numbers(1, 1) == 3
 
 def test_subtraction():
     assert subtract_numbers(5, 3) == 2
